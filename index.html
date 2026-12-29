@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRATTORULIONA · DAILY ORACLE</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="page">
+    <!-- 最初に表示する生年月日入力画面 -->
+    <section id="birth-screen" class="card">
+      <p class="eyebrow">DAILY ORACLE</p>
+      <p class="sub-刻印">NO. XVII · TRATTORULIONA</p>
+      <h1 class="title">今日の日運数</h1>
+      <p class="footer-tip">生年月日を入力して、担当ノードのひとことを受け取ろう。</p>
+
+      <div class="birth-box">
+        <label for="birth-date" class="birth-label">生年月日</label>
+        <input id="birth-date" class="birth-input" type="date" />
+        <button id="calc-btn" class="btn btn-primary" type="button">占う</button>
+      </div>
+
+      <p id="birth-status" class="status-msg" aria-live="polite"></p>
+    </section>
+
+    <!-- 占ったあとに表示する結果カード -->
+    <section id="result-card" class="card" hidden>
+      <div id="day-number" class="number">1</div>
+      <p class="number-label">今日の日運数</p>
+
+      <div class="divider"></div>
+
+      <div class="avatar-wrap">
+        <img id="char-image" class="avatar" src="" alt="担当キャラクター" />
+      </div>
+
+      <p id="char-role" class="role">本日の担当：仭</p>
+      <p id="char-name" class="char-name">神樹 仭</p>
+
+      <div class="quote-box">
+        <h2 class="quote-title">今日のひとこと</h2>
+        <p id="quote-text" class="quote-text">
+          「1」はスタートの数字。今日は考え込むより先に動いたほうが早いぜ。
+        </p>
+      </div>
+
+      <p id="footer-tip" class="footer-tip">今日の座標を、そっと観測してみよう。</p>
+
+      <div class="actions">
+        <a id="x-share-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+          Xでシェア
+        </a>
+        <button id="copy-btn" class="btn btn-secondary" type="button">
+          結果をコピー
+        </button>
+        <button id="change-birth-btn" class="btn btn-ghost" type="button">
+          生年月日を変える
+        </button>
+        <button id="reroll-btn" class="btn btn-ghost" type="button">
+          担当を変える
+        </button>
+      </div>
+      <p id="status-msg" class="status-msg" aria-live="polite"></p>
+      <p class="share-note">
+        <span>#リオナ数秘</span> 付きでシェアすると、公式から反応が届くかも。
+      </p>
+    </section>
+  </main>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
